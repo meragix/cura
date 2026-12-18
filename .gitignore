@@ -30,3 +30,6 @@ CLAUDE.md
 .flutter-plugins-dependencies
 /build/
 /coverage/
+
+# Cura local config (may contain secrets such as github_token)
+.cura/
