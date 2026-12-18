@@ -10,6 +10,27 @@
   <a href="https://github.com/meragix/cura"><img src="https://img.shields.io/github/stars/meragix/cura?style=social" alt="GitHub Stars"></a>
 </p>
 
+> [!WARNING]
+> **This project is archived and no longer maintained.** The repository is read-only and the package is discontinued on pub.dev. No further releases or fixes will be published.
+
+## Why it is archived
+
+A single 0-100 health score turned out not to be useful enough. Most of its inputs (likes, pub points, downloads, verified publisher) are already visible on pub.dev, and a score does not tell you what to do next.
+
+Known issues in the last release (0.11.0):
+
+- Security advisories are matched by package name only, not by resolved version. A project can be reported as vulnerable for a version range it does not use, and `--fail-on-vulnerable` (enabled by default) then fails CI.
+- Only `pubspec.yaml` is read, so resolved versions and transitive dependencies are not audited.
+- `--json` output is not valid JSON when warnings are printed, and `--no-cache` is rejected by the CLI.
+
+## Alternatives
+
+- **Security advisories:** `dart pub get` already reports advisories that affect your resolved versions ([documentation](https://dart.dev/go/pub-security-advisories)).
+- **Outdated and discontinued packages:** `dart pub outdated`.
+- **Lockfile-based CVE, license and SBOM scanning in CI:** community tools such as [pubguardian](https://pub.dev/packages/pubguardian).
+
+The original documentation is kept below for reference.
+
 ---
 
 ## Overview
